@@ -172,7 +172,7 @@ In `honeygrove.tests` befinden sich die Unittests des Projekts. Es gibt Unittest
 
 # Architektur
 
-![Honeygrove UML Klassendiagramm](https://git.informatik.uni-hamburg.de/iss/bp-itsec/raw/master/docs/doc_entwicklerhandbücher/doc_honeygrove_entwickerhandbuch/UML_Honeygrove.png)
+![Honeygrove UML Klassendiagramm](https://github.com/UHH-ISS/honeygrove/raw/master/wiki_resources/UML_Honeygrove.png)
 
 Die Architektur von Honeygrove basiert auf verschiedenen Services, die vom `ServiceController`verwaltet werden. Alle Services implementieren das `ServiceBaseModel`, daher muss der `ServiceController` nur dieses kennen.
 

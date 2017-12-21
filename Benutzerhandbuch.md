@@ -164,7 +164,7 @@ entwickelt werden können.
 
 * **Pybroker**
 Die Kommunikation zwischen Management-Konsole und Honeypots wird durch Broker-Endpoints realisiert.
-Broker inklusive Python-bindings (Pybroker) kann hier bezogen werden: [Broker Github](https://github.com/bro/brokermarkdown) (Stand: 11.08.2017)
+Broker inklusive Python-bindings (Pybroker) kann hier bezogen werden: [Broker Github](https://github.com/bro/broker) (Stand: 21.12.2017)
 
 #### Installation
 Es ist keine weitere Installation der Management-Konsole vonnöten.

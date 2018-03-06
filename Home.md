@@ -1,3 +1,5 @@
+![Honeygrove Logo](https://github.com/UHH-ISS/honeygrove/raw/master/wiki_resources/honeygrove_logo.png)
+
 Welcome to the honeygrove wiki!
 
 The User Guides and further documentations are WIP.

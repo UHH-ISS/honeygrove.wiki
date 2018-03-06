@@ -30,7 +30,8 @@ The dependencies will be installed via `apt` and `pip3`.
 - remember to look at `config.py` before you start honeygrove for the first time
 
 ## Configuration
-All configuration is done in `config.py`:
+All configuration is done in `config.py`. Changes will be effective after restarting `honeygrove.sh`.
+To change settings of the running honeypot, the management-console must be used.
 
 | configurable variable | Description |
 | -------------------- | ----------- |
@@ -44,4 +45,25 @@ All configuration is done in `config.py`:
 | `tcpFlagSnifferName`  | name of the "TcpFlagSniffer" |
 | `httpResponseHeader` | header that will be send during a http response |
 | `httpHTMLDictionary` | dictionary of the supported pages |
-| `httpResources`      | path to the resources for the HTTPService |
+| `httpResources`      | path to the resources for the "HTTPService" |
+| `httpPort`           | port on wich the "HTTPServive" should listen |
+| `httpName`           | name of the "HTTPService" |
+| `sshPort`            | port on wich the "SSHService" should listen |
+| `sshName`            | name of the "SSHService" |
+| `ssh_real_shell`     | if set to "True", all commands will be executed in the real shell of the host. **The host system will be accessible by attackers**. |
+| `ftpPort`            | port on wich the "FTPService" should listen |
+| `ftpName`            | name of the "FTPService" |
+| `path_to_filesys`     | path to the xml-filesystem, used by services with FilesystemParser |
+| `tokendir`           | path to the files that should be visible in the fake filesystem |
+| `tokenDatabase`      | path to the database containing the accepted login credentials |
+| `honeytokendbGenerating` | dictionary of services that can create Honeytokens |
+| `honeytokendbProbabilities` | dictionary of probabilities regarding the generation of honeytokens (see above) |
+| `sshAcceptsFiles`    | set to "True" to allow the "SSHService" to accept Files (e.g. via wget) |
+| `ftpAcceptsFiles`    | set to "True" to allow the "FTPService" to accept Files (e.g. via put) |
+| `quarantineDir`      | path to the directory, where the received files should be written |
+| `startupList`        | list of names of services, that should be started automatically on startup of honeygrove |
+| `noPortSpecificService` | list of names of services, that are allowed to listen on multiple ports |
+| `tcpTimeout`         | time after that a SYN answered with a SYN/ACK will be considered as scan |
+| `BrokerComIp`        | adress on wich the Broker Endpoint should listen |
+| `BrokerComPort`      | port on wich the Broker Endpoint should listen |
+| `honeygrove_start`   | set to "True": Services that are set to "active" will be started automatically |

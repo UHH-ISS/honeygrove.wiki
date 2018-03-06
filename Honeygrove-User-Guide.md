@@ -1,18 +1,18 @@
-# About Honeygrove
+## About Honeygrove
 Honeygrove is a modular honeypot written in python, consisting of multiple service interfaces. The interactions of an attacker with this services are logged and can be sent via Broker (optional).
 
-# Requirements
-## Ressources
+## Requirements
+### Ressources
 Honeygrove originally was tested on a Raspberry Pi 3 Model B  with Quad Core CPU (1.2 GHz) and 1 GB RAM, but limitations should be expected.
 
-## Operating System
+### Operating System
 Honeygrove was tested on the following Operating Systems:
 - Ubuntu 16.4
 - Debian 9.1
 
 It could work on other distributions, too. If Broker is unavailable on your platform, you can disable the use of it, but then no communication with the monitoring stack or management-console will be possible.
 
-## Packages
+### Packages
 The following packages will be installed during installation process:
 - Twisted 17.5.0
 - Broker (pybroker /mfischer/broker-multihop)
@@ -77,3 +77,17 @@ To change settings of the running honeypot, the management-console must be used.
 | `init_peer_ip`       | the address of the initial peering of the BrokerEndpoint |
 | `init_peer_port`     | the port of the initial peering of the BrokerEndpoint |
 | `honeygrove_start`   | set to "active": Services that are listed in `startupList` will be started automatically |
+
+## Starting Honeygrove
+Run `honeygrove.sh` with root privileges. If `print_status` or `print_alerts` is enabled, honeygrove will print to stdout. You can pipe the output to a file or use the output otherwise. Disable `print_status` and `print_alerts` to only write to file given in `logpath`.
+
+## Use cases of the services
+
+### SSH
+You can connect to the "SSHService" of the honeypot simply via `ssh <username>@<host> -p <portnumber>`. You can look at the HoneytokenDB to test the login with accepted credentials.
+
+### FTP
+You can connect to the "FTPService" of the honeypot using `ftp`, followed by the command `open <host> <portnumber>`. You can look at the HoneytokenDB to test the login with accepted credentials.
+
+### HTTP
+One way to connect to the "HTTPService" is via your web browser. You can display the saved site via: `<host>:<port>/<site>`. New sites can be added through the management-console or by copying the file into the directory given in `httpResources`.

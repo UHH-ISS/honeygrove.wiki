@@ -40,6 +40,11 @@ To change settings of the running honeypot, the management-console must be used.
 | `hp_description`     | describe your honeypot (e.g. location) |
 | `resources`          | path to the directory for various resources for the honeypot |
 | `logpath`            | path of the local log file |
+| `use_broker`          | set to "True" to use the "BrokerEndpoint" for communication with the EKStack and the management-console |
+| `print_status`       | print to sdtout: includes `INFO`-, `HEARTBEAT`, `RESPONSE`- and `ERROR`-messages |
+| `print_alerts`       | print to stdout: includes `LOGIN`-, `REQUEST`-, `FILE`- and `SYN`-messages |
+| `log_status`       | write to logfile: includes `INFO`-, `HEARTBEAT`, `RESPONSE`- and `ERROR`-messages |
+| `log_alerts`       | write to logfile: includes `LOGIN`-, `REQUEST`-, `FILE`- and `SYN`-messages |
 | `listenServicePorts` | ports on wich the "ListenService" should listen |
 | `listenServiceName`  | name of the "ListenService" |
 | `tcpFlagSnifferName`  | name of the "TcpFlagSniffer" |
@@ -51,8 +56,10 @@ To change settings of the running honeypot, the management-console must be used.
 | `sshPort`            | port on wich the "SSHService" should listen |
 | `sshName`            | name of the "SSHService" |
 | `ssh_real_shell`     | if set to "True", all commands will be executed in the real shell of the host. **The host system will be accessible by attackers**. |
+| `SSH_conn_per_host`  | number of max. allowed concurrent SSH connections per host address, prevent hosts from opening too many shells |
 | `ftpPort`            | port on wich the "FTPService" should listen |
 | `ftpName`            | name of the "FTPService" |
+| `FTP_conn_per_host`  | number of max. allowed concurrent FTP connections per host address, prevent hosts from opening too many shells |
 | `path_to_filesys`     | path to the xml-filesystem, used by services with FilesystemParser |
 | `tokendir`           | path to the files that should be visible in the fake filesystem |
 | `tokenDatabase`      | path to the database containing the accepted login credentials |
@@ -64,6 +71,9 @@ To change settings of the running honeypot, the management-console must be used.
 | `startupList`        | list of names of services, that should be started automatically on startup of honeygrove |
 | `noPortSpecificService` | list of names of services, that are allowed to listen on multiple ports |
 | `tcpTimeout`         | time after that a SYN answered with a SYN/ACK will be considered as scan |
-| `BrokerComIp`        | adress on wich the Broker Endpoint should listen |
+| `BrokerComIp`        | address on wich the Broker Endpoint should listen |
 | `BrokerComPort`      | port on wich the Broker Endpoint should listen |
-| `honeygrove_start`   | set to "True": Services that are set to "active" will be started automatically |
+| `init_peer`          | set to "True": BrokerEndpoint will initially peer with given address and port (see below). Use this if no management-console is available. |
+| `init_peer_ip`       | the address of the initial peering of the BrokerEndpoint |
+| `init_peer_port`     | the port of the initial peering of the BrokerEndpoint |
+| `honeygrove_start`   | set to "active": Services that are listed in `startupList` will be started automatically |

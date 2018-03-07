@@ -1,3 +1,5 @@
+[Home](https://github.com/UHH-ISS/honeygrove/wiki)
+
 User Guides:
 * [Honeygrove user guide](https://github.com/UHH-ISS/honeygrove/wiki/Honeygrove-User-Guide)
 * Incident-Monitoring user guide

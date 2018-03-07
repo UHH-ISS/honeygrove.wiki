@@ -40,11 +40,13 @@ To change settings of the running honeypot, the management-console must be used.
 | `hp_description`     | describe your honeypot (e.g. location) |
 | `resources`          | path to the directory for various resources for the honeypot |
 | `logpath`            | path of the local log file |
-| `use_broker`          | set to "True" to use the "BrokerEndpoint" for communication with the EKStack and the management-console |
+| `geodatabasepath`    | relative path (from given `resources`-directory, see above) to the database containing location informations regarding IP addresses |
+| `use_broker`         | set to "True" to use the "BrokerEndpoint" for communication with the EKStack and the management-console |
+| `use_geoip`          | set to "True" to use geo location lookup for ip addresses in log events, you must set the path to the database containing the information in `geodatabasepath`, see above |
 | `print_status`       | print to sdtout: includes `INFO`-, `HEARTBEAT`, `RESPONSE`- and `ERROR`-messages |
 | `print_alerts`       | print to stdout: includes `LOGIN`-, `REQUEST`-, `FILE`- and `SYN`-messages |
-| `log_status`       | write to logfile: includes `INFO`-, `HEARTBEAT`, `RESPONSE`- and `ERROR`-messages |
-| `log_alerts`       | write to logfile: includes `LOGIN`-, `REQUEST`-, `FILE`- and `SYN`-messages |
+| `log_status`         | write to logfile: includes `INFO`-, `HEARTBEAT`, `RESPONSE`- and `ERROR`-messages |
+| `log_alerts`         | write to logfile: includes `LOGIN`-, `REQUEST`-, `FILE`- and `SYN`-messages |
 | `listenServicePorts` | ports on wich the "ListenService" should listen |
 | `listenServiceName`  | name of the "ListenService" |
 | `tcpFlagSnifferName`  | name of the "TcpFlagSniffer" |

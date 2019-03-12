@@ -172,7 +172,7 @@ In `honeygrove.tests` befinden sich die Unittests des Projekts. Es gibt Unittest
 
 # Architektur
 
-![Honeygrove UML Klassendiagramm](https://github.com/UHH-ISS/honeygrove/raw/master/wiki_resources/UML_Honeygrove.png)
+![Honeygrove UML Klassendiagramm](img/UML_Honeygrove.png)
 
 Die Architektur von Honeygrove basiert auf verschiedenen Services, die vom `ServiceController`verwaltet werden. Alle Services implementieren das `ServiceBaseModel`, daher muss der `ServiceController` nur dieses kennen.
 
@@ -208,9 +208,9 @@ Wobei die Buchstaben als Liste von Zahlen verstanden werden können und jeweils 
         <dir name="root">
             <file name="hello_world.py"/>
         </dir>
-        <dir name="asdf"/>    
+        <dir name="asdf"/>
     </dir>
-</dir>    
+</dir>
 ```
 Der äußerste bzw. oberste Ordner (in diesem Beispiel `/`)  wird standardmäßig ignoriert und ist das home Verzeichnis falls in der ersten Zeile kein entsprechender Kommentar vorhanden ist. Die `1` zeigt somit auf den Ordner `home` (da wir bei 0 anfangen zu zählen) und die `0` danach auf das erste Unterverzeichnis in `home` nämlich `root`.
 Wird also ein Service gestartet, dem dieses XML Dokument zugrunde liegt, würde ein `ls` Befehl zum Anzeigen aller Dateien im aktuellen Verzeichnis die Datei `hello_world.py` liefern. Möchte man stattdessen das home Verzeichnis nicht in `root` haben sondern in `asdf`, müsste der Kommentar in der ersten Zeile zu `<!--1, 1--> `geändert werden, um auf das zweite Unterverzeichnis von  `home ` (nämlich  `asdf `) zu zeigen.

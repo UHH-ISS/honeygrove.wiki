@@ -39,7 +39,7 @@ Als JSON-String versendet, werden diese im CIMBrokerEndpoint durch die Funktion 
 Bestimmte Logs werden, bevor man diese an ES weiterleitet, erst in einer Malware-Hash-Registry überprüft. Genaueres wird im Abschnitt Malware erläutert.
 In ES angekommen, können die Logs wie in einer Datenbank verarbeitet werden. Kibana stellt hierfür eine geeignete Software dar, welche die Logs aus ES verwendet und als Visualisierung in einem Dashboard darstellen kann.
 
-![Alternativtext](https://github.com/UHH-ISS/honeygrove/raw/master/wiki_resources/uebersichtsdiagramm.png)
+![Overview diagram](img/uebersichtsdiagramm.png)
 
 ##### Malware
 

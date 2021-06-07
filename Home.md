@@ -1,4 +1,4 @@
-![Honeygrove Logo](img/honeygrove_logo.png)
+![Honeygrove Logo](img/honeygrove_logo_v2.png)
 
 Welcome to the honeygrove wiki!
 
